@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обратная связь по курсу</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Хедер как в Stepik -->
+<header class="main-header">
+    <nav class="navbar">
+        <!-- Просто текст Stepik слева, как в оригинале -->
+        <a href="/" class="navbar__logo-link">
+            Stepik
+        </a>
+
+        <div class="navbar__links">
+            <a href="/" class="navbar__link">Главная</a>
+            <a href="/catalog" class="navbar__link">Каталог</a>
+            <a href="/learn" class="navbar__link">Моё обучение</a>
+            <a href="/requests" class="navbar__link">Заявки</a>
+        </div>
+
+        <div class="navbar__search">
+            <input type="text" placeholder="Поиск курсов..." class="navbar__search-input">
+        </div>
+
+        <div class="navbar__spacer"></div>
+
+        <div class="navbar__divider"></div>
+
+        <div class="navbar__profile">
+            <!-- Аватарка с инициалом -->
+            <div class="navbar__profile-avatar">А</div>
+        </div>
+    </nav>
+</header>
+
+<!-- Основной контейнер -->
+<main class="container">
+    <h1>Заявки преподавателей на проведение опроса</h1>
+
+    <!-- Кнопка создания заявки (стиль Stepik) -->
+    <button class="button">+ Создать заявку</button>
+
+    <!-- Сетка карточек (как в Stepik) -->
+    <div class="grid">
+
+        <!-- Карточка заявки 1 -->
+        <div class="card">
+            <h3>Опрос по курсу «Веб-разработка»</h3>
+            <p>Преподаватель: Иванов И.И.</p>
+            <p>Группа: ПИ-201</p>
+            <span class="badge badge-warning">Новая заявка</span>
+            <br><br>
+            <button class="button">Рассчитать результаты</button>
+        </div>
+
+        <!-- Карточка заявки 2 -->
+        <div class="card">
+            <h3>Опрос по курсу «Базы данных»</h3>
+            <p>Преподаватель: Петрова А.С.</p>
+            <p>Группа: БИ-202</p>
+            <span class="badge badge-success">Опрос проведен</span>
+            <br><br>
+            <button class="button">Посмотреть отчет</button>
+        </div>
+
+        <!-- Карточка заявки 3 -->
+        <div class="card">
+            <h3>Опрос по курсу «Алгоритмы»</h3>
+            <p>Преподаватель: Сидоров П.А.</p>
+            <p>Группа: ПМИ-203</p>
+            <span class="badge badge-info">В обработке</span>
+            <br><br>
+            <button class="button">Детали</button>
+        </div>
+
+    </div>
+</main>
+
+<!-- Футер как в Stepik -->
+<footer class="page-footer">
+    <div class="container">
+        <div class="page-footer__row">
+            <div class="page-footer__col">
+                © 2026, Обратная связь по курсу
+            </div>
+            <div class="page-footer__col">
+                <a href="#">О проекте</a> | <a href="#">Помощь</a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
